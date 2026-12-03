@@ -1,6 +1,6 @@
 # ⚡ EnergyOps AI — Energy Operations RAG Assistant
 
-A runnable **portfolio MVP** combining deterministic energy analytics with document retrieval and optional local LLM synthesis.
+A Python application for exploring building electricity readings and querying technical documents, with optional local LLM synthesis.
 
 ## Project overview
 
@@ -41,8 +41,8 @@ The Streamlit interface includes five KPI indicators, a selectable building and 
 Python **3.11+** is required.
 
 ```bash
-git clone https://github.com/Subashsuresh99/energyops-ai-rag-assistant.git
-cd energyops-ai-rag-assistant
+git clone https://github.com/Subashsuresh99/Energyops-AI-Rag-Assistant.git
+cd Energyops-AI-Rag-Assistant
 python -m venv .venv
 source .venv/bin/activate             # Windows: .venv\Scripts\activate
 pip install -e '.[dashboard,dev]'
@@ -134,7 +134,7 @@ CLI ingestion preserves original page numbers; the dashboard flattens PDF text a
 
 ```bash
 pip install -e '.[dev]'
-pytest
+python -m pytest
 python scripts/evaluate.py
 ```
 
