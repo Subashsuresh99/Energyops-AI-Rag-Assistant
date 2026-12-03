@@ -18,4 +18,4 @@ jobs:
       - name: Ruff critical lint
         run: ruff check --select E9,F src scripts tests
       - name: Test suite
-        run: pytest
+        run: python -m pytest
